@@ -1,6 +1,7 @@
-path: ./dataset
-train: images/train
-val: images/val
+path: ./train_data
+train: train/images
+val: valid/images
 
 names:
-  0: plastic_bottle
+  0: plastic_bag
+  1: plastic_bottle

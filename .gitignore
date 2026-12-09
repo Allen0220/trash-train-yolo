@@ -1,0 +1,6 @@
+train_data/
+dataset/
+runs/
+*.pt
+__pycache__/
+.venv/

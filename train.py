@@ -9,9 +9,10 @@ if __name__ == '__main__':
     # 開始訓練
     results = model.train(
     data="data.yaml",
-    epochs=150,
+    epochs=10,
     imgsz=640,
     device=0,
-    batch=16,      # <--- 這裡要補上逗號
+    batch=4,      # <--- 這裡要補上逗號
     patience=30,   # <--- 這裡的拼字要改對 (patience)
+    workers=0
     )
